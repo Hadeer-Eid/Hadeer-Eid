@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Hadeer Eid, a passionate Software Developer focused on building modern and clean web applications.<br>I’m developing strong skills in Frontend (HTML, CSS, Bootstrap, JavaScript) and moving into React and .NET.<br>With a background in graphic design, I combine good code with good design to create better user experiences.<br>I’m committed to continuous learning, real projects, and growing into a professional Full-Stack Developer.
+Hi, I’m Hadeer Eid, a passionate Software Developer focused on building modern and clean web applications.<br>I’m developing strong skills in Frontend (HTML, CSS, Bootstrap, JavaScript) and moving into React and .NET.<br>, I combine good code with good design to create better user experiences.<br>I’m committed to continuous learning, real projects, and growing into a professional Full-Stack Developer.
 
 
 ## 🌐 Socials:
